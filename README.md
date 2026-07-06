@@ -47,10 +47,10 @@ Regions like Western Africa (8.3% margin) and Western Europe (12.6% margin) unde
 
 ## Charts
 
-![Discount vs Profit Margin](charts/chart_discount_margin.png)
-![Category Margin](charts/chart_category_margin.png)
-![Monthly Trend](charts/chart_monthly_trend.png)
-![Region Profit](charts/chart_region_profit.png)
+![Discount vs Profit Margin](chart_discount_margin.png)
+![Category Margin](chart_category_margin.png)
+![Monthly Trend](chart_monthly_trend.png)
+![Region Profit](chart_region_profit.png)
 
 ## Tools Used
 Python, pandas (cleaning, groupby aggregation, binning), matplotlib (visualization)
